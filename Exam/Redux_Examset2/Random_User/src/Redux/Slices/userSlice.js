@@ -28,7 +28,7 @@ const userSlice = createSlice({
           }
         },
         clearusers:(state)=>{
-            state.savedusers=[]
+          
             state.allusers=[]
         },
         removeuser:(state,aciton)=>{
